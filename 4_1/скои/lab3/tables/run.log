@@ -1,0 +1,23 @@
+Extracting CNN features for train and validation...
+Epoch 01: train 0.71792 77.78%, val 0.81134 76.00%
+Epoch 02: train 0.56777 79.68%, val 0.66551 85.33%
+Epoch 03: train 0.49176 81.90%, val 0.59426 85.33%
+Epoch 04: train 0.44596 83.49%, val 0.54110 85.33%
+Epoch 05: train 0.41320 84.76%, val 0.50985 86.67%
+Epoch 06: train 0.38806 86.35%, val 0.48940 86.67%
+Epoch 07: train 0.36649 87.94%, val 0.46653 89.33%
+Epoch 08: train 0.35012 87.62%, val 0.44683 88.00%
+Epoch 09: train 0.33413 89.21%, val 0.44111 88.00%
+Epoch 10: train 0.32181 88.89%, val 0.42702 89.33%
+Epoch 11: train 0.30935 89.52%, val 0.41446 89.33%
+Epoch 12: train 0.29857 90.48%, val 0.40894 89.33%
+Epoch 13: train 0.28878 90.79%, val 0.40590 88.00%
+Epoch 14: train 0.27964 90.48%, val 0.39975 89.33%
+Epoch 15: train 0.27130 91.11%, val 0.40129 88.00%
+Epoch 16: train 0.26366 91.43%, val 0.39636 89.33%
+Epoch 17: train 0.25599 91.75%, val 0.39008 89.33%
+Epoch 18: train 0.24989 91.43%, val 0.39199 86.67%
+Epoch 19: train 0.24280 92.06%, val 0.38210 89.33%
+Epoch 20: train 0.23669 91.43%, val 0.37946 88.00%
+Extracting test features after selecting the checkpoint...
+Test: 54/60, accuracy=90.00%, loss=0.30905
